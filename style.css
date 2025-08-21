@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+*{
+    background-color: black;
+    color: white;
+    font-family: 'nunito';
+}
+
+#display{
+    font-size: 3cm;
+    text-align: center;
+}
+
+.buttons{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 12%;
+}
+
+.buttons div{
+font-size: 30px;
+padding: 10px 20px;
+background: rgb(84, 4, 243);
+border-radius: 10px;
+cursor: pointer;
+border: none;
+height: 40px;
+width: 75px;
+}
+
+.inactive{
+    background-color: #817f7f !important;
+    pointer-events: none;
+    opacity: 0.6;
+}
